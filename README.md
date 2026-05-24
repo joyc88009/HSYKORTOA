@@ -1,2 +1,1 @@
-# HSYKORTOA
-APP_PASSWORD = "hsykort2026"
+
